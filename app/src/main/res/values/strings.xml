@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="app_name">BooksListView</string>
+
+<!-- Subjects -->
+<string-array name="subjects">
+    <item>C++</item>
+    <item>Kotlin</item>
+    <item>Java</item>
+</string-array>
+
+<!-- Books for each subject -->
+<string-array name="cpp_books">
+    <item>C++ How to Program</item>
+    <item>Effective Modern C++</item>
+    <item>The C++ Programming Language</item>
+</string-array>
+
+<string-array name="kotlin_books">
+    <item>Kotlin in Action</item>
+    <item>Head First Kotlin</item>
+    <item>Atomic Kotlin</item>
+</string-array>
+
+<string-array name="java_books">
+    <item>Effective Java</item>
+    <item>Java: The Complete Reference</item>
+    <item>Head First Java</item>
+</string-array>
+</resources>
